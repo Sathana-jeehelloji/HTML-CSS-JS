@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Image Gallery</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            grid-template-rows: repeat(3, 150px);
+            gap: 10px;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+    .item1 {
+        grid-row: span 2;
+    }
+    .item2{
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    
+       
+    </style>
+</head>
+<body>
+    <h1>Plant Gallery</h1>
+    <div class="gallery">
+        <img src="/image 1.jpeg" class="item1">
+        <img src="/image 2.jpeg" class="item2">
+        <img src="/image 3.jpeg" class="item3">
+        <img src="/image 4.jpeg" class="item4">
+        <img src="/image 5.jpeg" class="item2">
+        <img src="/image 6.jpeg" class="item3">
+        <img src="/image 7.jpeg" class="item1">
+        <img src="/image 9.jpeg" class="item3">
+        <img src="/image 10.jpeg" class="item4">
+        <img src="/image 11.jpeg" class="item2">
+        <img src="/image 1.jpeg" class="item3">
+        <img src="/image 2.jpeg" class="item1">
+        <img src="/image 3.jpeg" class="item2">
+        <img src="/image 4.jpeg" class="item3">
+        <img src="/image 5.jpeg" class="item4">
+        <img src="/image 6.jpeg" class="item1">
+        <img src="/image 7.jpeg" class="item3">
+        <img src="/image 9.jpeg" class="item2">
+        <img src="/image 10.jpeg" class="item3">
+        <img src="/image 6.jpeg" class="item3">
+        <img src="/image 5.jpeg" class="item1">
+
+    </div>
+</body>
+</html>

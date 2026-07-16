@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainfall Data Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .rainfall-table {
+            width: 100%;
+            max-width: 800px;
+            
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .rainfall-table th, 
+        .rainfall-table td {
+            padding: 12px 15px;
+            text-align: center;
+        }
+        
+        .rainfall-table thead tr {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .rainfall-table tbody tr {
+            border-bottom: 1px solid #dddddd;
+        }
+        
+        .rainfall-table tbody tr:nth-of-type(even) {
+            background-color: #f3f3f3;
+        }
+        
+        .rainfall-table tbody tr:last-of-type {
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .rainfall-table tbody tr.high-rainfall {
+            background-color: rgba(52, 152, 219, 0.3);
+        }
+        
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 0.8em;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <h1>Annual Rainfall Data</h1>
+    
+    <table class="rainfall-table">
+        <thead>
+            <tr>
+                <th>Month</th>
+                <th>Rainfall (mm)</th>
+                <th>Days with Rain</th>
+                <th>Average Temperature (°C)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>January</td>
+                <td>45.2</td>
+                <td>8</td>
+                <td>5.7</td>
+            </tr>
+            <tr>
+                <td>February</td>
+                <td>38.6</td>
+                <td>7</td>
+                <td>6.3</td>
+            </tr>
+            <tr class="high-rainfall">
+                <td>March</td>
+                <td>68.9</td>
+                <td>12</td>
+                <td>9.2</td>
+            </tr>
+            <tr>
+                <td>April</td>
+                <td>55.3</td>
+                <td>10</td>
+                <td>12.4</td>
+            </tr>
+            <tr class="high-rainfall">
+                <td>May</td>
+                <td>75.6</td>
+                <td>14</td>
+                <td>16.8</td>
+            </tr>
+            <tr>
+                <td>June</td>
+                <td>42.7</td>
+                <td>8</td>
+                <td>20.5</td>
+            </tr>
+            <tr>
+                <td>July</td>
+                <td>35.9</td>
+                <td>6</td>
+                <td>23.1</td>
+            </tr>
+            <tr>
+                <td>August</td>
+                <td>41.2</td>
+                <td>7</td>
+                <td>22.8</td>
+            </tr>
+            <tr class="high-rainfall">
+                <td>September</td>
+                <td>62.5</td>
+                <td>11</td>
+                <td>19.3</td>
+            </tr>
+            <tr class="high-rainfall">
+                <td>October</td>
+                <td>78.3</td>
+                <td>15</td>
+                <td>14.7</td>
+            </tr>
+            <tr>
+                <td>November</td>
+                <td>59.1</td>
+                <td>12</td>
+                <td>9.8</td>
+            </tr>
+            <tr>
+                <td>December</td>
+                <td>51.8</td>
+                <td>10</td>
+                <td>6.4</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <footer>
+        <p>Data source: Weather Station Records 2024 | Last updated: March 2025</p>
+    </footer>
+</body>
+</html>

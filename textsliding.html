@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <style> body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f0f4f8;
+    }
+    
+    .slide-in-text {
+        font-size: 3rem;
+        color: #333;
+        opacity: 0;
+        transform: translateX(-100%);
+        animation: slideIn 1s ease-out forwards;
+    }
+    
+    @keyframes slideIn {
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+</style>
+    <title>Slide In Text Animation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 class="slide-in-text">Have a nice Day!</h1>
+</body>
+</html>

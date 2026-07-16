@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <style>
+        /* Container styling */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr); /* 7 equal columns */
+            grid-template-rows: repeat(3, auto); /* 3 rows, height auto-adjusts */
+            gap: 10px; /* Space between grid items */
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Gallery item base styling */
+        .gallery-item {
+            background-color: #f0f0f0;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .item1 {
+            grid-column: span 2; 
+            grid-row: span 2;  
+        }
+
+        .item2 {
+            grid-column: span 3; 
+        }
+
+        .item3 {
+            grid-row: span 2;  
+        }
+
+        .item4 {
+            grid-column: span 2; 
+        }
+
+        .item8 {
+            grid-column: span 2; 
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: repeat(4, 1fr); /* Reduce to 4 columns on tablet */
+                grid-template-rows: auto;
+            }
+
+            .item1, .item2, .item3, .item4, .item8 {
+                grid-column: span 2; /* Adjust spans for smaller screens */
+                grid-row: span 1;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr); /* 2 columns on mobile */
+            }
+
+            .item1, .item2, .item3, .item4, .item8 {
+                grid-column: span 1; /* Single column span on mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <div class="gallery-item"><img src="/image 1.jpeg"></div>
+        <div class="gallery-item"><img src="/image 2.jpeg"></div>
+        <div class="gallery-item"><img src="/image 3.jpeg"></div>
+        <div class="gallery-item"><img src="/image 4.jpeg"></div>
+        <div class="gallery-item"><img src="/image 5.jpeg"></div>
+        <div class="gallery-item"><img src="/image 6.jpeg"></div>
+        <div class="gallery-item"><img src="/image 7.jpeg"></div>
+        <div class="gallery-item"><img src="/image 9.jpeg"></div>
+        <div class="gallery-item"><img src="/image 10.jpeg"></div>
+        <div class="gallery-item"><img src="/image 11.jpeg"></div>
+    </div>
+</body>
+</html>

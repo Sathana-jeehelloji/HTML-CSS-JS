@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Student Registration Form
+    </title>
+    <link rel="icon" type="image" href="./rform.jpeg">
+  </head>
+<body>
+<h1><center>Student Registration Form</center></h1>
+
+<form action="/action_page.php">
+    <label for="fname">Name:</label>  <input type="text" id="fname" name="fname" >
+    <br><br>
+    <label for="lname">Father's name:</label>   <input type="text" id="lname" name="lname">
+    <br><br>
+    <label for="lname">Mother's's name:</label>   <input type="text" id="lname" name="lname">
+    <br><br>
+    <label for="phone">Enter a phone number:</label>   <input type="tel" id="phone" name="phone" placeholder="12345-67890"  required>
+    <br><br>
+    <label for="mail">Mail:</label> <input type="email" id="email" name="email" placeholder="someone@gmail.com">
+    <br><br>
+    <label for="Gender">Gender:</label> <input type="radio" id="html" name="gender" value="Male"> <label for="html">Male</label>  <input type="radio" id="html" name="gender" value="Female"> <label for="html">Female</label>
+    <br><br>
+    <label for="Date of Birth:">Date of Birth:</label> <input type="date" id="birthday" name="birthday"> 
+    <br><br>
+    <label for="Address">Address:</label>  <input type="text" id="fname" name="fname" size="50" placeholder="Street: House: Road:">
+    <br><br>
+    <label for="Blood Group: "> Blood Group </label>
+    <select name="Blood group" id="Blood group">
+      <option value="Blood Group">Select</option>
+      <option value="Blood Group">A</option>
+      <option value="Blood Group">B</option>
+      <option value="Blood Group">A+</option>
+      <option value="Blood Group">A-</option>
+      <option value="Blood Group">B+</option>
+      <option value="Blood Group">B-</option>
+      <option value="Blood Group">O+</option>
+      <option value="Blood Group">O-</option>
+    </select>
+    <br><br>
+    <label for="Department">Department:</label> <input type="radio" id="html" name="Department" value="Department"> <label for="html">CSE</label>  <input type="radio" id="html" name="Department" value="Department"> <label for="html">EEE</label> <input type="radio" id="html" name="Department" value="Department"> <label for="html">BBA</label>
+    <br><br>
+    <label for="Course">Course:</label>
+    <input type="checkbox" id="course1" name="course1" value="C"><label for="course1"> C</label>
+    <input type="checkbox" id="course2" name="course2" value="C++"><label for="course2"> C++</label>
+    <input type="checkbox" id="course3" name="course3" value="Java"><label for="course3"> Java </label>
+    <input type="checkbox" id="course4" name="course4" value="AI"><label for="course4"> AI </label>
+    <input type="checkbox" id="course5" name="course5" value="Machine Learning"><label for="course5"> Machine Learning </label>
+    <input type="checkbox" id="course6" name="course6" value="Robotics"><label for="course6"> Robotics </label>
+    
+    <br><br>
+    <input type="file" id="myFile" name="filename">
+    <br><br><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
